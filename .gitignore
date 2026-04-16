@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.so
+
+.venv/
+venv/
+env/
+ENV/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+.DS_Store
+
+# Training outputs
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+runs/
+logs/
+
+# Local environment files
+.env
+.env.*
